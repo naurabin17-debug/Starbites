@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbites - Pesanan Berhasil!</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart.js"></script> 
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="star">Star</span><span class="bites">bites</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="success-content">
+        <div class="success-box">
+            <div class="success-icon">✅</div>
+            <h1>Pesanan Berhasil Dibuat! 🎉</h1>
+            <p>Thank you for ordering mochi from Starbites. We have received your order and will process it shortly.</p>
+            
+            <div class="next-steps">
+                <h3>What's next?</h3>
+                <p>Our team will contact you via WhatsApp or Email to confirm the order and payment details (if you choose Bank Transfer).</p>
+            </div>
+
+            <a href="index.html" class="button back-home-btn">Kembali ke Beranda</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Starbites Mochi. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Panggil fungsi cleanCart() setelah halaman sukses dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+            // Kita akan tambahkan fungsi cleanCart di cart.js
+            if (typeof cleanCart === 'function') {
+                cleanCart();
+            }
+        });
+    </script>
+</body>
+</html>

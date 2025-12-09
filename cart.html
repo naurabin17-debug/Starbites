@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbites - Keranjang Belanja</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="star">Star</span><span class="bites">bites</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"class="active">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cart-content">
+        <h1>Keranjang Belanja Anda 🛍️</h1>
+        
+        <div class="cart-container">
+            <section class="cart-items">
+                <h2>Item Anda</h2>
+                
+                <div id="cart-list-container">
+                    <p class="empty-cart-message" style="text-align: center;">Keranjang Anda masih kosong. Yuk, pilih mochi favorit!</p>
+                </div>
+                
+            </section>
+            
+            <section class="cart-summary">
+                <h2>Ringkasan Pesanan</h2>
+                <div class="summary-line">
+                    <span>Subtotal:</span>
+                    <span id="cart-subtotal">Rp 0</span>
+                </div>
+                <div class="summary-line">
+                    <span>Diskon:</span>
+                    <span id="cart-discount">Rp 0</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total Keseluruhan:</span>
+                    <span id="cart-total">Rp 0</span>
+                </div>
+                
+                <a href="checkout.html" class="button checkout-btn">Lanjutkan ke Pembayaran</a>
+                <a href="menu.html" class="continue-shopping">Lanjut Belanja</a>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Starbites Mochi. All rights reserved.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+
+</body>
+</html>
